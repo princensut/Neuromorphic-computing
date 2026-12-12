@@ -1,0 +1,245 @@
+Engineering Memory into Matter: MXene-Based Adaptive Neuromorphic Systems for Multimodal Sensory Intelligence
+
+Abstract
+ 
+Keywords: Neuromorphic Computing, Two-Dimensional Materials, Synaptic Plasticity, Multimodal Sensing 
+1. Introduction
+1.1 Engineering Memory into Matter
+1.1.1 Conventional and Physical Memory
+1.1.2 Memory as a Material State
+1.1.3 Memory-Enabled Computation
+1.2 Conventional Computing: The Memory–Computation Bottleneck
+1.2.1 Separated memory and processor
+1.2.2 Data-Movement Bottleneck
+1.2.3 Energy and Scaling barriers
+1.3 Neuromorphic Computing: Bringing Memory and Computation Together
+1.3.1 Brain-Inspired Computing
+1.3.2 Neurons and Artificial Synapses
+1.3.3 In-Memory and Event-Driven Computing
+1.4 Biological Principles of Adaptive Computing
+1.4.1 Synaptic Plasticity
+1.4.2 Learning and Adaptation
+1.4.3 Translating Biological Principles into Hardware
+1.5 Hardware Realization of Neuromorphic Computing
+1.5.1 Memristive Devices
+1.5.2 Synaptic Transistors
+1.5.3 Physical Representation of Synaptic Weights
+1.5.4 Analog In-Memory Computation
+1.6 Materials Landscape for Neuromorphic Hardware
+1.6.1 Conventional Neuromorphic Materials
+1.6.2 Emerging 2D Materials
+1.6.3 Material-Level Challenges and Opportunities
+1.7 Why Two-Dimensional Materials?
+1.7.1 Structural and Electronic Advantages
+1.7.2 Surface and Interface Tunability
+1.7.3 Flexible and Sensory Integration
+1.8 Why MXene? A Tunable Platform for Adaptive Neuromorphic Systems
+1.8.1 Structural and Chemical Characteristics
+1.8.2 Distinctive Properties of MXenes
+1.8.3 MXene for Sensing and Memory
+1.8.4 MXene for Neuromorphic Functions
+1.9 From Sensing to Multimodal Sensory Intelligence
+1.9.1 Conventional vs. Neuromorphic Sensing
+1.9.2 In-Sensor and In-Memory Processing
+1.9.3 Adaptive Sensory Processing
+1.9.4 Multimodal Integration
+1.10 Scope, Perspective and Organization of This Review
+1.10.1 Existing Research Gaps
+1.10.2 Perspective and Contribution of This Review
+1.10.3 Scope and Organization
+2. MXene: From Material to Memory
+2.1 MXene as a Dynamic Material Platform
+2.1.1 MXene Composition and Family
+2.1.2 Dynamic and Stimuli-Responsive Nature
+2.2 Structure–Property–Function Relationships: Electrical, Mechanical, Optical and Ferroelectric Dimensions
+2.2.1 Electrical Properties
+2.2.2 Mechanical and Optical Properties
+2.2.3 Ferroelectric and Polarization-Related Behavior
+2.3 Surface Terminations, Defects and Interlayer Chemistry as Tunable Design Levers
+2.3.1 Surface Terminations
+2.3.2 Defects and Vacancies
+2.3.3 Interlayer Chemistry and Interactions
+2.4 Synthesis Pathways and the Property Fingerprint They Leave Behind
+2.4.1 Etching and Delamination
+2.4.2 Structural and Chemical Modifications
+2.4.3 Synthesis–Structure–Property Relationships
+2.5 Reading the Material: Characterization as a Window into State and Composition
+2.5.1 Structural and Morphological Characterization
+2.5.2 Chemical and Surface Characterization
+2.5.3 Electrical and Functional Characterization
+2.6 Physical State Variables and the Origins of Memory Formation
+2.6.1 Conductance and Resistance States
+2.6.2 Charge, Ionic and Interfacial States
+2.6.3 State Retention and Evolution
+2.7 Ionic, Electronic and Interfacial Dynamics
+2.7.1 Ionic Dynamics
+2.7.2 Electronic Transport
+2.7.3 Interfacial and Electrochemical Dynamics
+2.8 Volatile, Non-Volatile and Fading Memory
+2.8.1 Volatile Memory
+2.8.2 Non-Volatile Memory
+2.8.3 Fading and Time-Dependent Memory
+2.9 Memory–Plasticity Trade-offs
+2.9.1 Retention and Adaptability
+2.9.2 Stability and Plasticity
+2.9.3 Implications for Neuromorphic Function
+3. From Physical Dynamics to Synaptic Learning
+3.1 Biological Synapses as a Design Paradigm
+3.1.1 Synaptic Communication
+3.1.2 Synaptic Weight and Plasticity
+3.1.3 Biological Principles for Artificial Synapses
+3.2 Short- and Long-Term Plasticity
+3.2.1 Short-Term Plasticity
+3.2.2 Long-Term Plasticity
+3.2.3 Transition Between Memory Timescales
+3.3 LTP/LTD, PPF/PPD and Frequency Dependence
+3.3.1 Potentiation and Depression
+3.3.2 Paired-Pulse Facilitation and Depression
+3.3.3 Frequency-Dependent Response
+3.4 Spike-Timing-Dependent Plasticity
+3.4.1 Spike Timing and Synaptic Modification
+3.4.2 STDP Learning Window
+3.4.3 Hardware Realization of STDP
+3.5 Fading Memory and Temporal Information Processing
+3.5.1 Memory Decay and Relaxation
+3.5.2 Temporal Signal Processing
+3.5.3 Short-Term Memory as Computation
+3.6 History- and Context-Dependent Plasticity
+3.6.1 Stimulus History
+3.6.2 Context-Dependent Response
+3.6.3 Adaptive Synaptic Behavior
+3.7 Synaptic Nonlinearity, Symmetry and Dynamic Range
+3.7.1 Nonlinear Weight Modulation
+3.7.2 Potentiation–Depression Symmetry
+3.7.3 Dynamic Range and Weight States
+3.8 From Synaptic Behaviour to Learning Rules and Neural Computation
+3.8.1 Synaptic Behaviour as Learning Rules
+3.8.2 Weight Update and Neural Computation
+3.8.3 From Device Dynamics to Learning
+
+4. Engineering MXene Neuromorphic Devices
+4.1 Memristive Architectures: Building a Synapse from a Material
+4.1.1 Device Structure and Operating Principle
+4.1.2 Resistive Switching and Conductance States
+4.1.3 Synaptic Functionality
+4.2 Synaptic Transistor Architectures
+4.2.1 Two- and Three-Terminal Architectures
+4.2.2 Programming and Readout
+4.2.3 Synaptic Weight Modulation
+4.3 MXene as Active Layer, Electrode, Gate and Interface
+4.3.1 MXene as Active Layer
+4.3.2 MXene as Electrode
+4.3.3 MXene as Gate and Interface
+4.4 Ion Migration, Charge Trapping and Ferroelectric Switching: Competing Pathways to the Same Behaviour
+4.4.1 Ion Migration
+4.4.2 Charge Trapping and Detrapping
+4.4.3 Ferroelectric Switching
+4.4.4 Mechanism–Performance Relationship
+4.5 Ferroelectric MXene Heterostructures: A Distinct Route to Volatile and Non-Volatile Switching
+4.5.1 Ferroelectric–MXene Interfaces
+4.5.2 Volatile and Non-Volatile Switching
+4.5.3 Synaptic and Memory Characteristics
+4.6 Hybrid MXene Neuromorphic Devices
+4.6.1 MXene–2D Material Hybrids
+4.6.2 MXene–Polymer and Organic Hybrids
+4.6.3 MXene–Ferroelectric Hybrids
+4.7 Device Variability, Noise and Stochasticity
+4.7.1 Device-to-Device Variability
+4.7.2 Noise and Fluctuations
+4.7.3 Stochastic Synaptic Behaviour
+4.8 From Individual Devices to Arrays and Crossbars
+4.8.1 Device Integration
+4.8.2 Synaptic Arrays and Crossbar Architectures
+4.8.3 Scaling and Interconnect Challenges
+5. MXene from Sensing to Multimodal Intelligence
+5.1 MXene as a Dynamic Sensory Interface: Light, Pressure and Gas as Memory Inputs
+5.1.1 Optical Sensing
+5.1.2 Pressure and Tactile Sensing
+5.1.3 Gas and Chemical Sensing
+5.2 Benchmarking the Senses: Photodetection, Tactile and Olfactory Performance
+5.2.1 Sensitivity and Detection Metrics
+5.2.2 Response, Recovery and Selectivity
+5.2.3 Comparison Across Sensory Modalities
+5.3 From Sensing to Sensory Memory: When a Signal Becomes a State
+5.3.1 Stimulus-Induced State Changes
+5.3.2 Sensory Memory and Retention
+5.3.3 Temporal and Adaptive Response
+5.4 Sensor–Memory–Compute Convergence
+5.4.1 Co-Located Sensing and Memory
+5.4.2 Physical Signal Processing
+5.4.3 Sensor–Memory–Compute Architectures
+5.5 In-Sensor and Near-Sensor Computing
+5.5.1 In-Sensor Processing
+5.5.2 Near-Sensor Processing
+5.5.3 Data-Movement Reduction
+5.6 Single-Modality Neuromorphic Perception: Vision, Touch and Smell
+5.6.1 Neuromorphic Vision
+5.6.2 Neuromorphic Touch
+5.6.3 Neuromorphic Olfaction
+5.7 Multimodal Sensory Integration and Cross-Modal Fusion
+5.7.1 Multimodal Sensor Integration
+5.7.2 Cross-Modal Information Fusion
+5.7.3 Shared and Complementary Representations
+5.8 SNN- and ANN-Based Sensory Processing
+5.8.1 SNN-Based Processing
+5.8.2 ANN-Based Processing
+5.8.3 Hardware–Algorithm Co-Design
+5.9 From Multimodal Perception to Adaptive Intelligence
+5.9.1 Context-Aware Perception
+5.9.2 Learning and Adaptation
+5.9.3 Toward Autonomous Sensory Intelligence
+
+6. Flexible, Adaptive and Embodied MXene Systems
+6.1 Flexible and Wearable Neuromorphic Devices
+6.1.1 Flexible Device Architectures
+6.1.2 Wearable and On-Skin Systems
+6.1.3 Mechanical Compatibility
+6.2 Electronic Skin and Human–Machine Interfaces
+6.2.1 Artificial Sensory Interfaces
+6.2.2 Human–Machine Interaction
+6.2.3 Multimodal Perception
+6.3 Mechanical Deformation and Neuromorphic Stability
+6.3.1 Strain-Dependent Device Response
+6.3.2 Mechanical–Electrical Coupling
+6.3.3 Stability Under Deformation
+6.4 Learning, Forgetting and Continual Adaptation
+6.4.1 Learning and Forgetting Dynamics
+6.4.2 Continual Adaptation
+6.4.3 Memory–Adaptation Trade-offs
+6.5 Online and In-Situ Learning
+6.5.1 Online Learning
+6.5.2 In-Situ Weight Updates
+6.5.3 Hardware-Level Adaptation
+6.6 Closed-Loop Sensory Processing
+6.6.1 Sensing–Decision–Response Loops
+6.6.2 Feedback and Adaptation
+6.6.3 Autonomous Interaction
+6.7 Self-Powered and Autonomous Operation
+6.7.1 Self-Powered Neuromorphic Devices
+6.7.2 Energy-Efficient Operation
+6.7.3 Autonomous Sensory Systems
+6.8 Toward Embodied Sensory Intelligence: Progress and Remaining Distance
+6.8.1 Embodied Perception and Interaction
+6.8.2 Current System-Level Limitations
+6.8.3 Path Toward Autonomous Intelligence
+
+7. Challenges
+7.1 Synthesis and Material-Level Challenges
+7.2 Device- and Interface-Level Challenges
+ 7.3 Sensor-Level Challenges
+ 7.4 Flexible Implementation Challenges
+ 7.5 System Integration Challenges
+ 7.6 Modeling and Simulation Gaps
+ 7.7 The Device-to-Intelligence Gap
+8. Outlook
+8.1 Benchmarking MXene Neuromorphic and Sensing Systems
+8.2 Device-to-System Performance: Where Current Research Stands
+8.3 Toward Standardized Testing Protocols and Cross-Study Comparability
+8.4 Progress in Forming-Free and Low-Power Device Designs 
+9. Future Perspective
+9.1 Emerging MXene Compositions and Heterostructure Strategies
+9.2 Toward Integrated, Model-Ready MXene Sensing-Computing Systems
+9.3 Long-Term Vision: Materials, Devices and System Integration 
+
+
+
